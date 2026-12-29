@@ -1,33 +1,53 @@
 # BISMUTH
 
-BISMUTH is a desktop application for hosting and managing Minecraft and Rust dedicated servers easily and locally. It handles automated server installation, process lifecycle management, UPnP port forwarding, firewall security, backups, and local-network remote administration via a mobile-optimized web UI.
+Run Minecraft and Rust game servers on your own PC and manage them from a browser on your home network.
 
-## Supported Servers
+## Supported games
 
-- **Minecraft Java Edition**:
-- **Minecraft Bedrock Edition**
-- **Rust**
+- Minecraft Java Edition (Vanilla, Paper, Fabric, Forge, NeoForge)
+- Minecraft Bedrock Edition
+- Rust (Vanilla, Oxide, Carbon)
 
-## Features
+## What it does
 
-- **Remote Access & Mobile Web UI**: Responsive LAN web interface with Apple HIG touch navigation, server switching drawer, and standardized mobile layouts for phones and tablets.
-- **Networking & UPnP**: Automatic UPnP port forwarding via `nat-upnp`, local network IP detection, and manual port configuration.
-- **Player Analytics**: Player session tracking, playtime, in-game statistics, and CSV export.
-- **Backups & Snapshots**: 1-click snapshot creation (ZIP) and world dimension export.
+- Downloads server software and portable runtimes (Java and SteamCMD) for you
+- Starts, stops, restarts, and updates servers with a live console
+- Backs up worlds to ZIP files and lets you import or export worlds
+- Manages mods, plugins, add-ons, allowlists, and IP blocks
+- Shows live CPU, RAM, and player stats (with CSV export)
+- Optional Bedrock-to-Java crossplay and live web maps
+- Updates and rolls back between releases right inside Settings (pulls from this repo)
+- Dark and light mode, works on desktop and phone screens over your local network
 
-## Download
+## Requirements
+
+- Windows 10/11 or Linux
+- Node.js 22 LTS
+
+## Download and run
 
 ### Windows
-1. Download [`BISMUTH-Portable.zip`](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Portable.zip) or [`BISMUTH.exe`](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH.exe).
-2. Extract the archive.
-3. Run `BISMUTH.exe` (requires Node.js LTS).
+1. Download [BISMUTH-Portable.zip](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Portable.zip).
+2. Unzip it somewhere you want to keep it.
+3. Run `BISMUTH.exe`. It sits in the system tray and opens the dashboard in your browser.
 
 ### Linux
-1. Download [`BISMUTH-Linux-Portable.zip`](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Linux-Portable.zip).
-2. Extract the archive.
-3. Run `./start-bismuth.sh` or launch `BISMUTH-Linux.desktop`.
+1. Download [BISMUTH-Linux-Portable.zip](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Linux-Portable.zip).
+2. Unzip it.
+3. Run `./start-bismuth.sh` (or open `BISMUTH-Linux.desktop`).
+
+## Updating
+
+Open **Settings** in BISMUTH and check the **Releases** section. You can install the latest release or roll back to an older tag. Your servers, worlds, and settings stay untouched, and if an update fails, BISMUTH restores the previous files.
+
+## Network access
+
+The web dashboard only accepts connections from your local network by default. Public internet access to the dashboard is blocked unless you turn it on yourself with `BISMUTH_ALLOW_PUBLIC_REMOTE=true`. You can also set a dashboard password for other devices on your Wi-Fi.
+
+## Older releases
+
+Browse every published build on the [Releases page](https://github.com/soap353/BISMUTH/releases).
 
 ## License
 
 MIT. See [LICENSE](./LICENSE).
-
