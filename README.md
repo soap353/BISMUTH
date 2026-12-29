@@ -26,10 +26,17 @@ Run Minecraft and Rust game servers on your own PC and manage them from a browse
 
 ## Download and run
 
-### Windows
+### Windows (recommended)
+1. Download [BISMUTH-Setup.exe](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Setup.exe) and run it.
+2. Pick optional extras in the wizard if you need them (Node.js LTS, Java OpenJDK 21, SteamCMD, or Steam).
+3. Launch BISMUTH from the Start Menu or desktop shortcut. It runs in the system tray and opens the dashboard in your browser.
+
+### Windows (portable zip)
 1. Download [BISMUTH-Portable.zip](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Portable.zip).
 2. Unzip it somewhere you want to keep it.
-3. Run `BISMUTH.exe`. It sits in the system tray and opens the dashboard in your browser.
+3. Run `BISMUTH.exe` (requires Node.js 22 LTS).
+
+> Note: BISMUTH builds are not code-signed yet, so Windows SmartScreen or Defender may show a warning for an unknown app. You can inspect the installer script (`scripts/installer.iss`) and launcher (`scripts/build-launcher.js`) or run from source if you prefer.
 
 ### Linux
 1. Download [BISMUTH-Linux-Portable.zip](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Linux-Portable.zip).
