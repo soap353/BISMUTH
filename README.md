@@ -23,7 +23,7 @@ Run Minecraft and Rust game servers on your own PC and manage them from a browse
 ## Requirements
 
 - Windows 10/11 or Linux
-- Node.js 22 LTS
+- Node.js 26 LTS (or 22+)
 
 ### Hardware by active players
 
@@ -49,7 +49,7 @@ Strong single-core CPU speed helps Minecraft tick performance more than high cor
 ### Windows (portable zip)
 1. Download [BISMUTH-Portable.zip](https://github.com/soap353/BISMUTH/releases/latest/download/BISMUTH-Portable.zip).
 2. Unzip it somewhere you want to keep it.
-3. Run `BISMUTH.exe` (requires Node.js 22 LTS).
+3. Run `BISMUTH.exe` (requires Node.js 26 LTS, or 22+).
 
 > Note: BISMUTH builds are not code-signed yet, so Windows SmartScreen or Defender may show a warning for an unknown app. You can inspect the installer script (`scripts/installer.iss`) and launcher (`scripts/build-launcher.js`) or run from source if you prefer.
 
