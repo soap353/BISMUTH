@@ -58,3 +58,4 @@ Browse every published build on the [Releases page](https://github.com/soap353/B
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
