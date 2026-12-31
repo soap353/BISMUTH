@@ -14,10 +14,8 @@ Run Minecraft and Rust game servers on your own PC and manage them from a browse
 - Starts, stops, restarts, and updates servers with a live console
 - Backs up worlds to ZIP files and lets you import or export worlds
 - Manages mods, plugins, add-ons, allowlists, and IP blocks
-- Shows live CPU, RAM, and player stats (with CSV export)
 - Optional Bedrock-to-Java crossplay and live web maps
-- Updates and rolls back between releases right inside Settings (pulls from this repo)
-- Dark and light mode, works on desktop and phone screens over your local network
+- Optional Minecraft global server map
 
 ## Requirements
 
